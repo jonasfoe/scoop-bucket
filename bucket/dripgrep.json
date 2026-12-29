@@ -1,12 +1,12 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "ripgrep-class search for structured data (Parquet, Arrow, DuckDB, SQLite, Excel, CSV/JSONL)",
   "homepage": "https://github.com/jonasfoe/dripgrep",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jonasfoe/dripgrep/releases/download/v0.8.0/dripgrep-win32-x64.zip",
-      "hash": "47380e7034399c9a28d5f2666344d21552af31dde3f1063ace7e461f66255342"
+      "url": "https://github.com/jonasfoe/dripgrep/releases/download/v0.9.0/dripgrep-win32-x64.zip",
+      "hash": "75438fb2333f129afba8b20c3ca31234c8bab1adba4773c085758c3e779561f6"
     }
   },
   "bin": "dripgrep.exe",
